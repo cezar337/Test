@@ -36,3 +36,11 @@ The goal of the project was to practice **basic web technologies** and understan
 2. Move project folder into the XAMPP htdocs directory:
     - **Windows** `C:\xampp\htdocs\Website`
     - **Linux:** `/opt/lampp/htdocs/REPO_NAME`
+3. Start Apache and MySQL from the XAMPP Control Panel.
+4. Import the database:
+ - Open phpMyAdmin
+ - Create a new database
+ - Inside the `Website/database`, locate the provided .sql file
+ - Import the .sql file into the created database
+5. Open the project in your browser:
+    `http://localhost/Website`
