@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 This project represents a **website developed during Year 1 of university** as part of a web development course.  
-The goal of the project was to practice **basic web technologies** and understand the fundamentals of building a static website.
+The goal of the project was to practice **basic web technologies** and understand the fundamentals of building a dynamic website.
 
 ---
 
