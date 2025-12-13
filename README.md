@@ -1,26 +1,35 @@
-# My Bakery Website
+# Bakery Website 🍞
 
-## Updates / Changelog
-## Update 0.1
-- php security user admin security
-- link review with database
+## 📌 Project Overview
+This project represents a **website developed during Year 1 of university** as part of a web development course.  
+The goal of the project was to practice **basic web technologies** and understand the fundamentals of building a static website.
 
-## Update  0.2
+---
 
-- Design review page
-- Design star select 
-- Include js
-- Add products
-- Design user_page
-- Add navigation (Home, Articles, Cart, Review)
+## 🛠 Technologies Used
+- HTML5  
+- CSS3  
+- PHP
+- JavaScript (basic)
 
-## Update 0.3
+---
 
-- Update products name and descriptions
-- Fix reviews for products
-- Improve background colors
-- Limit hompage to show only 3 products
-- Fixed layout for products and reviews
-- Fix README.md
+## 📂 Features
+- Multi-page website structure  
+- Responsive layout (basic)  
+- Clean and simple design  
+- Dynamic content
 
-test
+---
+
+## 🎓 Academic Context
+- **University project**  
+- **Year:** 1  
+- **Purpose:** Learning and practicing web development fundamentals  
+
+---
+
+## 🚀 How to Run
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/cezar337/bakery-website.git
