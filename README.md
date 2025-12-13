@@ -33,3 +33,6 @@ The goal of the project was to practice **basic web technologies** and understan
 1. Clone the repository:
    ```bash
    git clone https://github.com/cezar337/bakery-website.git
+2. Move project folder into the XAMPP htdocs directory:
+    - **Windows** `C:\xampp\htdocs\Website`
+    - **Linux:** `/opt/lampp/htdocs/REPO_NAME`
